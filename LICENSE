@@ -1,21 +1,57 @@
-MIT License
+ACT Launcher - Tescilli Lisans / Proprietary License
 
-Copyright (c) 2026 TurkishMadara07
+Copyright (c) 2026 TurkishMadara07. Tüm hakları saklıdır. All rights reserved.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+TÜRKÇE
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+1. ACT Launcher'ın kaynak kodu, derlenmiş dosyaları, görselleri, kozmetikleri ve
+   belgeleri ("Yazılım") TurkishMadara07'ye aittir. Bu bir açık kaynak lisansı
+   değildir.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+2. Hak sahibinin önceden verdiği yazılı izin olmadan Yazılımın tamamı ya da bir
+   kısmı kopyalanamaz, değiştirilemez, birleştirilemez, yayımlanamaz, dağıtılamaz,
+   alt lisanslanamaz, satılamaz, kiralanamaz, tersine mühendislikle çözülemez ve
+   Yazılımdan türetilmiş bir çalışma oluşturulamaz.
+
+3. Hak sahibinin resmî kanallarından indirilen derlenmiş launcher, yalnızca kişisel
+   ve ticari olmayan kullanım için kurulup çalıştırılabilir. Bu izin devredilemez
+   ve hak sahibi tarafından her zaman geri alınabilir.
+
+4. Kaynak kodun herkesin görebileceği bir yerde bulunması, ona bu lisansın
+   tanıdığından fazla bir hak vermez.
+
+5. Yazılım "olduğu gibi" sunulur. Hak sahibi, yasaların izin verdiği ölçüde,
+   Yazılımın kullanımından doğan hiçbir zarardan sorumlu değildir.
+
+6. Minecraft, Mojang AB'nin markasıdır. ACT Launcher, Mojang ya da Microsoft ile
+   bağlantılı değildir ve onlar tarafından onaylanmamıştır. Üçüncü taraf
+   kütüphaneler kendi lisanslarına tabidir.
+
+İzin talepleri için: https://github.com/TurkishMadara07
+
+ENGLISH
+
+1. The source code, compiled files, graphics, cosmetics and documentation of ACT
+   Launcher (the "Software") are owned by TurkishMadara07. This is not an open
+   source license.
+
+2. Without the prior written permission of the copyright holder, no part of the
+   Software may be copied, modified, merged, published, distributed, sublicensed,
+   sold, rented, reverse engineered, or used to create derivative works.
+
+3. The compiled launcher, when downloaded from the copyright holder's official
+   channels, may be installed and run for personal, non-commercial use only. This
+   permission is non-transferable and may be revoked by the copyright holder at
+   any time.
+
+4. The source code being publicly visible does not grant any rights beyond those
+   stated in this license.
+
+5. The Software is provided "as is". To the extent permitted by law, the copyright
+   holder is not liable for any damages arising from its use.
+
+6. Minecraft is a trademark of Mojang AB. ACT Launcher is not affiliated with or
+   endorsed by Mojang or Microsoft. Third-party libraries are subject to their own
+   licenses.
+
+Permission requests: https://github.com/TurkishMadara07
